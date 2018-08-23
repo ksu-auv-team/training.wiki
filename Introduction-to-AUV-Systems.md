@@ -1,8 +1,7 @@
 #Introduction to AUV Systems
 
 ## Here's how the submarine works.
-
-//insert image here
+![sub architectural diagram](https://raw.githubusercontent.com/ksu-auv-team/training/master/images/2018_sub_architecture.png)
 
 ### ncs-ros.py
 1. Captures images with OpenCV
