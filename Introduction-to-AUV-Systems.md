@@ -1,7 +1,6 @@
 ## Here's how the submarine works.
 ![sub architectural diagram](https://raw.githubusercontent.com/ksu-auv-team/training/master/images/2018_sub_architecture.png)
 
-
 ### OpenCV
 OpenCV is an image processing library that lets us read images and videos from cameras or files easily and gives us ways to process those images.
 
