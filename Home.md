@@ -5,3 +5,5 @@
 [[Software installation guide]]
 
 [[Goals for 2018]]
+
+[[Tutorials]]
