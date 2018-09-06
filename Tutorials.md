@@ -45,3 +45,17 @@ Learn Python the Hard Way is an ebook about Python that comes highly recommended
 [ROS tutorials](http://wiki.ros.org/ROS/Tutorials)
 
 The ROS wiki's intro to ROS. Focus on the basics and creating publishers and subscribers.
+
+## Neural Networks
+
+[3Blue1Brown Neural Networks](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
+
+YouTube videos explaining the basic principles of how neural networks work.
+
+[Tensorflow Playground](https://playground.tensorflow.org/)
+
+An online demo of a basic neural network. It's built in TensorFlow, another neural network library, but the concepts are applicable to everything.
+
+[Caffe Tutorial](http://caffe.berkeleyvision.org/tutorial/)
+
+The official tutorial for Caffe, the neural network library we use.
