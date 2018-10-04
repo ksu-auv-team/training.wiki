@@ -52,6 +52,10 @@ The ROS wiki's intro to ROS. Focus on the basics and creating publishers and sub
 
 YouTube videos explaining the basic principles of how neural networks work.
 
+[Stanford CS231n notes](http://cs231n.github.io/)
+
+A class notes page for a class on convolutional neural networks
+
 [Tensorflow Playground](https://playground.tensorflow.org/)
 
 An online demo of a basic neural network. It's built in TensorFlow, another neural network library, but the concepts are applicable to everything.
