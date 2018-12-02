@@ -44,6 +44,10 @@ Learn Python the Hard Way is an ebook about Python that comes highly recommended
 
 Has lots of practice problems for Python. It checks your work and shows you their solutions.
 
+[CodeWars](https://www.codewars.com)
+
+A little bit more challenging than CodingBats, but a great resource. A high code wars score also looks good on resumes.
+
 ## ROS
 
 [ROS tutorials](http://wiki.ros.org/ROS/Tutorials)
