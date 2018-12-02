@@ -40,7 +40,7 @@ Codecademy offers free interactive Python tutorials in Python 2.7, starting at t
 
 Learn Python the Hard Way is an ebook about Python that comes highly recommended. The free version only covers Python 3, but most of it is still applicable to Python 2.7.
 
-[CodingBat](https://Codingbat.com/python)
+[CodingBats](https://Codingbat.com/python)
 
 Has lots of practice problems for Python. It checks your work and shows you their solutions.
 
